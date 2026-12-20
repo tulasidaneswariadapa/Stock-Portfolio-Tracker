@@ -1,0 +1,6 @@
+STOCK PORTFOLIO REPORT
+======================
+AAPL | Quantity: 5 | Investment: $900
+AMZN | Quantity: 7 | Investment: $1330
+
+Total Investment: $2230
